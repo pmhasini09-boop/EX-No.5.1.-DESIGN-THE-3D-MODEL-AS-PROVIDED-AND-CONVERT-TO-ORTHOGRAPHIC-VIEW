@@ -16,19 +16,19 @@ To create orthographic view of given 3D model
 
 ### Create the Base Sketch
 
-1.Select Create Sketch.
-2.Select the XY Plane.
-3.Draw the main elongated base shape using the Line and Arc tools.
-4.Set the overall base length to 176 mm (drawing value 175.71 mm) and the overall width to 110 mm, including the extended mounting portions.
-5.Use the Dimension tool to set the required measurements.
+1. Select Create Sketch.
+2. Select the XY Plane.
+3. Draw the main elongated base shape using the Line and Arc tools.
+4. Set the overall base length to 176 mm (drawing value 175.71 mm) and the overall width to 110 mm, including the extended mounting portions.
+5. Use the Dimension tool to set the required measurements.
 
 ### Extrude the Base
 
-1.Finish the base sketch.
-2.Select the closed base profile.
-3.Click on the Extrude tool.
-4.Give the base a suitable thickness according to the side view.
-5.Click OK to create the 3D base.
+1. Finish the base sketch.
+2. Select the closed base profile.
+3. Click on the Extrude tool.
+4. Give the base a suitable thickness according to the side view.
+5. Click OK to create the 3D base.
 
 ### Create the Central Circular Boss
 
